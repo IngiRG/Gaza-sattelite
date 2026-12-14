@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:06:49.883706+00:00",
+  "generated_at": "2026-12-14T22:47:08.193173+00:00",
   "pipeline_version": 6,
   "selection_rule": "latest assessment on or before selected satellite acquisition date",
   "minzoom": 13,
